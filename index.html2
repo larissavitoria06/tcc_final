@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./css/index.css" />
+  <link rel="icon" href="../web/images/icon.jpg" type="image/x-icon" />
+  <title>Pet Gatô: o melhor petshop online, em todos os aspectos</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <h1>Pet Gatô</h1>
+    <li class="search-icon"></li>
+    <button onclick="window.location.href='carrinho.html'">
+      <img src="./docs/sacola.png" alt="Carrinho" />
+    </button>
+    <button onclick="window.location.href='login.html'">
+      <img src="./docs/pessoa.png" alt="Login" />
+    </button>
+  </header>
+
+   <div class="Containerheader">
+
+    <button onclick="window.location.href='cadastrar.html'">
+      <img src="./docs/cadastro.gif" alt="Cadastrar" width="40" height="40" />Cadastrar
+    </button>
+    <button onclick="window.location.href='./blog/blog1.html'">
+      <img src="./docs/noticias.gif" alt="blog" width="40" height="40" />Blog
+    </button>
+  </div>
+
+  <br /><br /><br /><br /><br />
+  <div class="anuncios">
+    <br /><br />
+    <button onclick="window.location.href='doacoes.html'">
+      <img src="./docs/doacao.gif" alt="Doação" width="40" height="40" />
+      <p style="color: black;">
+        <b style="color: rgb(75, 197, 235);">Brinquedos que fazem a diferença!</b><br />
+        Doe e ajude a levar felicidade para quem mais precisa.<br />
+        <b style="color: rgb(75, 197, 235);">Doe agora -></b>
+      </p>
+    </button>
+    <button onclick="window.location.href='consulta.html'">
+      <img src="./docs/veterinario.gif" alt="Acupuntura" width="40" height="40" />
+      <p style="color: black;">
+        <b style="color: rgb(75, 197, 235);">Consulta para pets:</b><br />
+        amor e saúde em cada ponto!<br />
+        <b style="color: rgb(75, 197, 235);">Agende Agora! -></b>
+      </p>
+      <br />
+    </button>
+    <button onclick="window.location.href='adocao.html'">
+      <img src="./docs/salve-os-animais.gif" alt="Blog" width="40" height="40" />
+      <p style="color: black;">
+        <b style="color: rgb(75, 197, 235);">Amor e cuidado!</b><br />
+        Faça a vida de um animalzinho feliz hoje, Adote um pet!<br />
+        <b style="color: rgb(75, 197, 235);">Adote Agora -></b>
+      </p>
+    </button>
+  </div>
+  <div class="banner">
+    <h5 class="banner-text">Frete fixo de R$10.00 reais para todo o Brasil</h5>
+    <h5 class="banner-text active">Compras acima de R$100,00 ganham um brinde</h5>
+  </div>
+
+  <div class="carousel" aria-label="Galeria de imagens de Petshop">
+    <br />
+    <img src="racao.gif" alt="petgato" class="active" />
+    <img src="petisco.gif" alt="petshop" />
+    <img src="tosa.gif" alt="cachorro" />
+    <button class="prev" aria-label="Imagem anterior">&#10094;</button>
+    <button class="next" aria-label="Próxima imagem">&#10095;</button>
+    <br /><br />
+  </div>
+
+  <div class="carousel-indicators" aria-label="Indicadores do carousel">
+  </div>
+
+  <div class="juros">
+    <button onclick="window.location.href='confira.html'">
+      <img src="./docs/relogio.png" alt="Receba em algumas horas" width="40" height="40" />
+      <p style="color: rgb(112, 109, 109);">
+        <b>Receba em algumas horas!</b><br />
+        Confira as regras ->
+      </p>
+    </button>
+    <button onclick="window.location.href='confira.html'">
+      <img src="./docs/cartao.png" alt="Parcele em 3x sem juros" width="40" height="40" />
+      <p style="color: rgb(112, 109, 109);">
+        <b>Parcele em 3x sem juros!</b><br />
+        Confira as regras ->
+      </p>
+    </button>
+    <button onclick="window.location.href='confira.html'">
+      <img src="./docs/entrega-rapida.png" alt="Frete Grátis" width="40" height="40" />
+      <p style="color: rgb(112, 109, 109);">
+        <b>Frete Grátis!</b><br />
+        Confira as regras ->
+      </p>
+    </button>
+    <button onclick="window.location.href='confira.html'">
+      <img src="./docs/petshop.png" alt="Retire e troque seu pedido na loja" width="40" height="40" />
+      <p style="color: rgb(112, 109, 109);">
+        <b>Retire e troque seu pedido na loja!</b
+        Confira as regras ->
+      </p>
+    </button>
+  </div>
+
+
+ <div class="text">
+  <h1><b style="color:rgb(0, 17, 255)">Produtos Recomendados:</b></h1>
+</div>
+
+<main class="mainContainer">
+  <div class="produtos-wrapper">
+    <div id="produtos-container">
+      <div class="produto-card">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.JVeCd7AwZo8_MkbeCxqhkgHaHa?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Produto 1">
+        <h3>Produto 1</h3>
+        <p>Cama de melancia 60 x 60</p>
+        <p>R$37.00</p>
+       
+      </div>
+      
+      <div class="produto-card">
+        <img src="https://http2.mlstatic.com/D_Q_NP_2X_670961-MLB53041927105_122022-E-comedouro-alto-duplo-para-cachorro-tamanho-g.webp" alt="Produto 2">
+        <h3>Comedouro elevado</h3>
+        <p>Comedouro Alto Duplo para Cães Tamanho M</p>
+        <p>R$ 83.00</p>
+      </div>
+
+      <div class="produto-card">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_905122-MLA93381235028_092025-F.webp" alt="Produto 3">
+        <h3>Brinquedos interativos</h3>
+        <p>Cores variadas</p>
+        <p>R$15.00.</p>
+      </div>
+
+      <div class="produto-card">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_917270-MLA96092644421_102025-F.webp" alt="Produto 4">
+        <h3>Ração GoldeN para gatos</h3>
+        <p>GoldeN Special de frango e carne 10.1kg</p>
+        <p>R$ 59.00</p>
+      </div>
+
+      <div class="produto-card">
+        <img src="https://a-static.mlcdn.com.br/1500x1500/racao-premium-para-cachorro-dog-chow-extralife-adulto-carne-frango-e-arroz-15kg/magazineluiza/233502800/b3fdb4a8f1d4578578781857b36c06c2.jpg" alt="Produto 5">
+        <h3>Ração Dog Chow</h3>
+        <p>Dog Chow Extralife Adulto Carne, Frango e Arroz 15kg</p>
+        <p>R$ 60.00</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+  <section class="section-fundo">
+    <svg class="fundo-svg" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#B4E3F1" d="M0,80 C150,0 350,0 600,80 C850,160 1050,160 1440,80 L1440,320 C1200,260 1000,260 800,320 C600,380 400,380 200,320 L0,320 Z"></path>
+    </svg>
+    <div class="fundoparcial-content">
+      <div class="pet">
+        <h1><b style="font-size: 35px;"></b></h1>
+      </div>
+      <div class="animal">
+  <button onclick="window.location.href='produtoscli.html'">
+    <img src="./docs/petshopdois.png"/>Produtos para seus pets
+  </button>
+</div>  </section>
+  <div class="cb">
+    <h1><b style="font-size: 45px;">Cuidados Básicos:</b></h1>
+  </div>
+
+
+  <div class="tosavet">
+    <div class="banho"onclick="window.location.href='https://daycarepet.com.br/banho-tosa'"></button>
+      <h2><b style="font-size: 50px;">Banho<br /> & Tosa</b>
+        Higiene e Conforto para o seu melhor amigo!
+      </h2>
+      <img src="./docs/banho-tosa-pet-shop.jpg" alt="Banho e Tosa" />
+    </div>
+    <div class="vet"><button onclick="window.location.href='consulta.html'">
+      <h2><b style="font-size: 50px;">Veterinário</b>
+        A saúde de seu pet, a sua prioridade
+      </h2>
+      <img src="./docs/veterinario.png" alt="Veterinário" /></button>
+    </div>
+  </div>
+  <div class="video">
+    <img src="./docs/Frete grátis 1.gif" alt="Saúde Pet" />
+  </div><br>
+  <div class="petgato">
+  <h2><b style="font-size: 15px; color: rgb(0, 17, 255);">Aqui no Pet Gatô, você encontra tudo o que o seu pet precisa.</b></h2>
+  </div>
+  <div class="carousel-promos">
+
+    <div class="promos">
+      <div class="prim">
+        <img src="./docs/dois.png" alt="Promoções" /><br><br>
+        <h2><b style="font-size: 20px;">Cuidadora de animais!</b></h2>
+      </div>
+      <div class="prim">
+        <img src="./docs/tres.png" alt="Promoções" /><br><br>
+        <h2><b style="font-size: 20px;">Tudo que você precisa!</b></h2><br>
+      </div>
+      <div class="prim">
+        <img src="./docs/cinco.png" alt="Promoções" /><br><br>
+        <center><h2><b style="font-size: 20px;">Vacinação do seu animal preferido!</b></h2><br>
+      </center></div>
+      <div class="prim">
+        <img src="./docs/seis.png" alt="Promoções" /><br><br>
+        <h2><b style="font-size: 20px;">Promoções Imperdíveis</b></h2><br>
+      </div>
+      <div class="prim">
+        <img src="./docs/sete.png" alt="Promoções" /><br><br>
+        <h2><b style="font-size: 20px;">Higiene Básica!</b></h2>
+      </div>
+    </div>
+  </div>
+
+  <div class="carousel-indicators" aria-label="Indicadores do carousel">
+  </div>
+  <div class="ôblog" >
+ 
+<h1><b style="font-size: 45px; color: rgb(0, 17, 255);">Blog Pet Gatô:</b></h1>
+  </div>
+<div class="blog">
+<div class="petum">
+  <div class="imn"> <img src="./docs/blog1.jpg" alt="Banho e Tosa" /></div>
+      <h2><b> Cuidados Essenciais para Filhotes</b>
+      </h2>
+    <p>A vacinação é fundamental para proteger o animal contra doenças graves, como cinomose e parvovirose. Já a vermifugação previne vermes intestinais que podem afetar...</p>
+    <h3>21/09/2025 | 6min de leitura</h3>
+    <button onclick="window.location.href='./blog/blog1.html'"><h4>Leia mais</button>
+  </div>
+
+  <div class="petum">
+      <div class="imn"> <img src="./docs/download.avif" alt="Banho e Tosa" /></div>
+      <h2><b > O que fazer se o Seu Pet estiver vesgo</b>
+      </h2>
+    <p> Alteração nos nervos que controlam os músculos dos olhos, o que pode causar desalinhamento ocular. Isso pode vir a...</p>
+    <br><h3>17/09/2025 | 5min de leitura</h3>
+    <br>
+    <button onclick="window.location.href='./blog/blog2.html'"><h4>Leia mais</h4></button>
+  </div>
+  <div class="petum">
+      <div class="imn"> <img src="./docs/blog3.jpg" alt="Banho e Tosa" /></div>
+      <h2><b > Como Proteger Seu Pet Durante o Verão</b>
+      </h2>
+    <p>O calor intenso pode prejudicar a saúde do seu pet. O asfalto quente pode queimar as patas dos animais e o calor excessivo pode levar à...</p>
+    <br><h3>08/10/2025 | 4min de leitura</h3>
+    <button onclick="window.location.href='./blog/blog3.html'"><h4>Leia mais</h4></button>
+  </div>
+  </div>
+
+<div class="desp">
+  <h1><b style="font-size: 45px; color: rgb(0, 17, 255);">Animais Desaparecidos:</b></h1>
+</div>
+    <div class="promocao">
+      <div class="prinm">
+        <img src="./docs/desaparecido1.png" alt="Promoções" /><br><br>
+      </div>
+      <div class="prinm">
+        <img src="./docs/desaparecido4.png" alt="Promoções" /><br><br>
+      </div>
+      <div class="prinm">
+        <img src="./docs/desaparecido5.png" alt="Promoções" /><br><br>
+      </div>
+      <div class="prinm">
+        <img src="./docs/desaparecido6.png" alt="Promoções" /><br><br>
+      </div>
+    </div>
+
+<div class="bomba">
+  <h1>Indicações de quem entende:🌍😺🐶</h1>
+
+  <div class="container-carrossel">
+    
+  <div class="carrosselum">
+       <div class="cardt">
+        <img src="./docs/viajar.jpg" alt="Produto 1">
+        <h5 style="font-size: 16px;">Viajar com quem mais ama</h5>
+        <p style="font-size: 12px;">Proporcionar uma viajem para o seu pet, agora é possivel!</p>
+       <div class="vejamais">
+        <a href="https://www.petworktravel.com.br/pt/" target="_blank">
+  <button>
+    <b style="color: blue;">Veja mais </b>
+  </button>
+</a>
+</div>
+      </div>
+      <div class="cardt">
+        <img src="./docs/creche.jpg" alt="Produto 1">
+        <h5 style="font-size: 16px;">Um lugar para socializar!</h5>
+        <p style="font-size: 12px;">Um lugar onde seu pet pode ficar,durante seu trabalho.</p>
+        
+        <div class="vejamais">
+        <a href="https://www.dogresort.com.br/" target="_blank">
+  <button>
+    <b style="color: blue;">Veja mais </b>
+  </button>
+</a>
+</div>
+      </div>
+      <div class="cardt">
+        <img src="./docs/spa.jpg" alt="Produto 1">
+        <h5 style="font-size: 16px;">Relaxar é um privilegio!</h5>
+        <p style="font-size: 12px;">Proporcione uma experiencia única para seu pet.</p>
+        
+        <div class="vejamais">
+        <a href="https://daycarepet.com.br/pet-spa" target="_blank">
+  <button>
+    <b style="color: blue;">Veja mais </b>
+  </button>
+</a>
+</div>
+      </div>
+      <div class="cardt">
+        <img src="./docs/bolsinha.jpg" alt="Produto 1">
+        <h5 style="font-size: 16px;">Hospetagem de elite!</h5>
+        <p style="font-size: 12px;">Hotel/Creche feito sob medida para seu companheiro.</p>
+         
+        <div class="vejamais">
+        <a href="https://alfdogpetcreche.com.br/?gad_source=1&gad_campaignid=22605562734&gbraid=0AAAAA_N_39wBy_VWFi3drNWCBdbE0xsyL&gclid=Cj0KCQjwjL3HBhCgARIsAPUg7a68OBxpd7M9LsIHzy9hWk-RfsrNovDAHp7dDqHwNaugCEnF5_C9EiIaAri-EALw_wcB" target="_blank">
+  <button>
+    <b style="color: blue;">Veja mais </b>
+  </button>
+</a>
+</div>
+      </div>
+      <div class="cardt">
+        <img src="./docs/lama.jpg" alt="Produto 1">
+        <h5 style="font-size: 16px;">Conheça passeios para fazer com o seu pet!</h5>
+        <p style="font-size: 12px;">Passear com o seu animalzinho é essencial, conheça alguns luga...</p>
+     
+ 
+        <div class="vejamais">
+        <a href="https://passeios.petsturistas.com.br/" target="_blank">
+  <button>
+    <b style="color: blue;">Veja mais </b>
+  </button>
+</a>
+        </div> 
+      </div>
+    </div>
+  </div>
+</div>
+
+  <footer class="footer">
+  <div class="footer-content">
+    <!-- Seção Sobre -->
+    <div class="footer-section">
+      <h3>Sobre o PetShop</h3>
+      <p>Somos uma loja dedicada ao bem-estar dos seus pets. Oferecemos produtos de qualidade e serviços personalizados para cães, gatos e outros animais.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Seção Links Úteis -->
+    <div class="footer-section">
+      <h3>Links Úteis</h3>
+      <ul>
+        <li><a href="#">Produtos para Cães</a></li>
+        <li><a href="#">Produtos para Gatos</a></li>
+        <li><a href="#">Serviços de Banho e Tosa</a></li>
+        <li><a href="#">Consultas Veterinárias</a></li>
+        <li><a href="#">Política de Privacidade</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Contato</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Rua das Flores, 123 - Centro, Jaguariúna - SP</p>
+      <p><i class="fas fa-phone"></i> (11) 93499-3499</p>
+      <p><i class="fas fa-envelope"></i> petgato@gmail.com</p>
+      <p><i class="fas fa-clock"></i> Seg-Sex: 9h às 18h | Sáb: 9h às 14h</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Newsletter</h3>
+      <p>Receba dicas e promoções exclusivas!</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Seu e-mail" required>
+        <button type="submit">Inscrever</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <center><p>&copy; 2025 PetShop. Todos os direitos reservados. Desenvolvido com ❤️ para pets.</p></center>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const carousel = document.querySelector('.carousel-promos');
+  if (!carousel) return;
+
+  const track = carousel.querySelector('.promos');
+  const items = track.querySelectorAll('.prim');
+  const prevBtn = carousel.querySelector('.carousel-btn-prev');
+  const nextBtn = carousel.querySelector('.carousel-btn-next');
+
+  // Verifica se os botões existem
+  if (!prevBtn || !nextBtn) return;
+
+  if (items.length <= 1) return;
+
+  let currentIndex = 0;
+  let itemWidth = 0;
+  let gap = 0;
+  const totalItems = items.length;
+
+  function calculateDimensions() {
+    gap = parseFloat(getComputedStyle(track).gap) || 0;
+    itemWidth = items[0].offsetWidth + gap;
+  }
+
+  function updateCarousel() {
+    const offset = -currentIndex * itemWidth;
+    track.style.transform = `translateX(${offset}px)`;
+  }
+
+  function moveNext() {
+    currentIndex = (currentIndex + 1) % totalItems;
+    updateCarousel();
+  }
+
+  function movePrev() {
+    currentIndex = (currentIndex - 1 + totalItems) % totalItems;
+    updateCarousel();
+  }
+
+  prevBtn.addEventListener('click', movePrev);
+  nextBtn.addEventListener('click', moveNext);
+
+  // Adicionando transição suave
+  track.style.transition = 'transform 0.3s ease-in-out';
+
+  calculateDimensions();
+  updateCarousel();
+
+  window.addEventListener('resize', () => {
+    calculateDimensions();
+    updateCarousel();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (document.activeElement === carousel || carousel.contains(document.activeElement)) {
+      if (e.key === 'ArrowLeft') movePrev();
+      if (e.key === 'ArrowRight') moveNext();
+    }
+  });
+});
+</script>
+
+
+  <script src="./js/index.js"></script>
+</body>
+</html>
